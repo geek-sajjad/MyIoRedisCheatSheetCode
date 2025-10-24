@@ -1,0 +1,40 @@
+{
+  "name": "redis-lab",
+  "version": "1.0.0",
+  "description": "A Node.js TypeScript Redis learning and experimentation project",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "dev:watch": "ts-node --watch src/index.ts",
+    "example:basic": "ts-node src/examples/basic-operations.ts",
+    "example:strings": "ts-node src/examples/string-operations.ts",
+    "example:lists": "ts-node src/examples/list-operations.ts",
+    "example:sets": "ts-node src/examples/set-operations.ts",
+    "example:hashes": "ts-node src/examples/hash-operations.ts",
+    "example:sorted-sets": "ts-node src/examples/sorted-set-operations.ts",
+    "example:pubsub": "ts-node src/examples/pubsub.ts",
+    "example:transactions": "ts-node src/examples/transactions.ts",
+    "example:streams": "ts-node src/examples/streams.ts",
+    "example:performance": "ts-node src/examples/performance-test.ts",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "redis",
+    "nodejs",
+    "typescript",
+    "ioredis",
+    "learning"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "ioredis": "^5.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.2",
+    "ts-node": "^10.9.1"
+  }
+}
